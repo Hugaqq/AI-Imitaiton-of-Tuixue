@@ -1,0 +1,7 @@
+{
+  "name": "签证脉搏 (VisaPulse) - 全球美签预约监测",
+  "description": "受 tuixue.com 启发的高性能美签预约监测仪表盘。具备实时趋势可视化、自动通知设置以及基于 Gemini 的 AI 签证建议。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
